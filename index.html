@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>R P S game</title>
+        <link rel="stylesheet" href="style.css">
+        
+    </head>
+    <body>
+        <p class="title">Rock paper Scissor Game</p>
+        <div>
+            <button onclick="" class="rock user-pick js-rock">
+            <img src="rps_img/rock-emoji.png" alt=""></button>
+            <button onclick="" class="rock user-pick js-paper">
+            <img src="rps_img/paper-emoji.png" alt=""></button>
+            <button onclick="" class="rock user-pick js-scissor">
+            <img src="rps_img/scissor-emoji.png" alt=""></button>
+        </div>
+        
+
+        <p class="js-result result"></p>
+        <p class="js-moves moves"></p>
+        
+        <p class="js-score score"></p>
+        <div>
+            <button onclick="reset()" class="reset-button">Reset Score</button>
+
+            <button class="auto-play-button" onclick="
+            auto_play()">Auto Play</button>
+        </div>
+        
+        <script src="script.js">
+        </script>
+    </body>
+    
+</html>

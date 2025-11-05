@@ -1,0 +1,50 @@
+body{
+    
+    background-color: rgb(29, 25, 25);
+    color: white;
+    font-family: arial;
+    max-width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.title{
+    font-size: 30px;
+    font-weight: bold;
+    
+}
+.user-pick{
+    background-color: rgb(29, 25, 25);
+    border-radius: 240px;
+    border: solid;
+    border-color: white;
+    width: 120px;
+    height: 120px;
+    cursor: pointer;
+    margin-left: 20px;
+}
+.user-pick img,
+.result-moves{
+    background-color:rgb(29, 25, 25);
+    width: 50px;
+}
+.result{
+    margin-top: 50px;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.moves{
+    display: flex;
+    justify-content: centre;
+}
+.score{
+    margin-top: 50px;
+}
+
+.reset-button,
+.auto-play-button{
+    padding: 8px 15px;
+    font-size: 15px;
+    cursor: pointer;
+}
